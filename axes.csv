@@ -1,0 +1,57 @@
+figure,panel,kind,y_pt,label
+Figure 12,pH,tick,60.652,150
+Figure 12,pH,tick,84.340,100
+Figure 12,pH,tick,108.028,50
+Figure 12,pH,tick,131.717,0
+Figure 12,pH,tick,155.405,-50
+Figure 12,pH,tick,179.093,-100
+Figure 12,pH,tick,202.782,-150
+Figure 12,EC,tick,256.781,200
+Figure 12,EC,tick,285.207,100
+Figure 12,EC,tick,313.633,0
+Figure 12,EC,tick,342.059,-100
+Figure 12,EC,tick,370.485,-200
+Figure 12,TDS,tick,60.652,150
+Figure 12,TDS,tick,84.340,100
+Figure 12,TDS,tick,108.028,50
+Figure 12,TDS,tick,131.717,0
+Figure 12,TDS,tick,155.405,-50
+Figure 12,TDS,tick,179.093,-100
+Figure 12,TDS,tick,202.782,-150
+Figure 12,Na+,tick,242.568,200
+Figure 12,Na+,tick,278.101,100
+Figure 12,Na+,tick,313.633,0
+Figure 12,Na+,tick,349.166,-100
+Figure 12,Na+,tick,384.698,-200
+Figure 24,pH,grid line,67.858,6.6
+Figure 24,pH,grid line,93.963,6.4
+Figure 24,pH,grid line,120.068,6.2
+Figure 24,pH,grid line,146.173,6
+Figure 24,pH,plot area top,54.805,6.70000
+Figure 24,pH,plot area bottom,172.278,5.80000
+Figure 24,TDS,grid line,56.965,2800
+Figure 24,TDS,grid line,71.379,2600
+Figure 24,TDS,grid line,85.793,2400
+Figure 24,TDS,grid line,100.207,2200
+Figure 24,TDS,grid line,114.621,2000
+Figure 24,TDS,grid line,129.035,1800
+Figure 24,TDS,grid line,143.450,1600
+Figure 24,TDS,grid line,157.863,1400
+Figure 24,TDS,plot area top,56.964,2800.01284
+Figure 24,TDS,plot area bottom,172.278,1199.99643
+Figure 24,EC,grid line,201.532,7
+Figure 24,EC,grid line,224.595,6
+Figure 24,EC,grid line,247.657,5
+Figure 24,EC,grid line,270.720,4
+Figure 24,EC,grid line,293.782,3
+Figure 24,EC,grid line,316.845,2
+Figure 24,EC,plot area top,201.532,7.00002
+Figure 24,EC,plot area bottom,316.845,2.00001
+Figure 24,Na+,grid line,201.532,160
+Figure 24,Na+,grid line,222.498,140
+Figure 24,Na+,grid line,243.464,120
+Figure 24,Na+,grid line,264.430,100
+Figure 24,Na+,grid line,285.396,80
+Figure 24,Na+,grid line,306.362,60
+Figure 24,Na+,plot area top,201.532,160.00041
+Figure 24,Na+,plot area bottom,316.845,50.00037
